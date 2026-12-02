@@ -1,0 +1,5 @@
+metric,n_obs,brazil_gap_at_2012,us_annual_trend,brazil_diff_slope,interaction_t_stat,interaction_p_value,r_squared,structural_trajectory
+Gini Coefficient (0-100),48,12.922,0.0341,-0.3254,-8.473,0,0.9811,Statistically Converging
+Top 10% / Bottom 20% Income Ratio,48,7.697,0.0058,-0.285,-7.461,0,0.9516,Statistically Converging
+"Gender LFPR Gap (Male - Female, pp)",52,9.626,-0.162,-0.09,-3.203,0.0024,0.9795,Statistically Converging
+Real Wage Index (2012 = 100),40,-0.386,0.4823,0.4293,2.153,0.0381,0.7358,Statistically Converging
