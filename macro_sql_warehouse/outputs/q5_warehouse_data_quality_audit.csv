@@ -1,0 +1,17 @@
+source_id,source_name,country_iso3,category,frequency,indicator_key,total_observations,earliest_date,latest_date,last_etl_status,last_run_timestamp
+BCB_SGS,Banco Central do Brasil - SGS,BRA,inflation,M,BR_IPCA_MOM,202,2010-01-01,2026-10-01,SUCCESS,2026-12-03 01:56:57
+BCB_SGS,Banco Central do Brasil - SGS,BRA,exchange_rate,D,BR_PTAX_SELL,4248,2010-01-04,2026-12-02,SUCCESS,2026-12-03 01:56:57
+BCB_SGS,Banco Central do Brasil - SGS,BRA,monetary_policy,D,BR_SELIC_TARGET,6180,2010-01-01,2026-12-02,SUCCESS,2026-12-03 01:56:57
+BCB_SGS,Banco Central do Brasil - SGS,BRA,labor_market,M,BR_UNEMPLOYMENT_PNADC,176,2012-03-01,2026-10-01,SUCCESS,2026-12-03 01:56:57
+FRED,Federal Reserve Economic Data (FRED),BRA,exchange_rate,D,USD_BRL_SPOT,4225,2010-01-04,2026-11-23,SUCCESS,2026-12-03 01:56:57
+FRED,Federal Reserve Economic Data (FRED),USA,commodities,M,GLOBAL_COMMODITIES,202,2010-01-01,2026-10-01,SUCCESS,2026-12-03 01:56:57
+FRED,Federal Reserve Economic Data (FRED),USA,financial_risk,D,GLOBAL_VIX,4288,2010-01-04,2026-12-01,SUCCESS,2026-12-03 01:56:57
+FRED,Federal Reserve Economic Data (FRED),USA,inflation,M,US_CPI_INDEX,201,2010-01-01,2026-10-01,SUCCESS,2026-12-03 01:56:57
+FRED,Federal Reserve Economic Data (FRED),USA,monetary_policy,D,US_FED_FUNDS,6179,2010-01-01,2026-12-01,SUCCESS,2026-12-03 01:56:57
+FRED,Federal Reserve Economic Data (FRED),USA,labor_market,M,US_UNEMPLOYMENT,201,2010-01-01,2026-10-01,SUCCESS,2026-12-03 01:56:57
+WB_WDI,World Bank - World Development Indicators,BRA,macro_growth,A,BR_GDP_GROWTH_WDI,16,2010-12-31,2025-12-31,SUCCESS,2026-12-03 01:56:57
+WB_WDI,World Bank - World Development Indicators,BRA,inequality,A,BR_GINI_WDI,14,2011-12-31,2024-12-31,SUCCESS,2026-12-03 01:56:57
+WB_WDI,World Bank - World Development Indicators,BRA,labor_market,A,BR_LFPR_WDI,16,2010-12-31,2025-12-31,SUCCESS,2026-12-03 01:56:57
+WB_WDI,World Bank - World Development Indicators,USA,macro_growth,A,US_GDP_GROWTH_WDI,16,2010-12-31,2025-12-31,SUCCESS,2026-12-03 01:56:57
+WB_WDI,World Bank - World Development Indicators,USA,inequality,A,US_GINI_WDI,15,2010-12-31,2024-12-31,SUCCESS,2026-12-03 01:56:57
+WB_WDI,World Bank - World Development Indicators,USA,labor_market,A,US_LFPR_WDI,16,2010-12-31,2025-12-31,SUCCESS,2026-12-03 01:56:57
