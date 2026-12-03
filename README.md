@@ -8,7 +8,7 @@ A collection of empirical macroeconomics, econometrics, and data engineering pro
 
 | Project / Module | Focus | Tools & Data | Status |
 | :--- | :--- | :--- | :--- |
-| [`fedfunds_selic_regression.py`](./fedfunds_selic_regression.py) | Econometric OLS regression analyzing the relationship and rate transmission between the US Fed Funds rate and Brazil's Selic rate | Python, `statsmodels`, `pandas`, FRED API, BCB SGS API | Completed |
+| [`policy_rate_transmission/`](./policy_rate_transmission/) | Modular econometric pipeline analyzing US–Brazil policy rate pass-through, Newey–West HAC regressions, and lead–lag timing | Python, `statsmodels`, `scipy`, `pandas`, `matplotlib`, FRED & BCB SGS APIs | Completed |
 | [`central_bank_sentiment/`](./central_bank_sentiment/) | Bilingual NLP pipeline scoring hawkish/dovish policy tone in FOMC (English) and COPOM (Portuguese) statements against actual rate moves | Python, `BeautifulSoup`, `pandas`, `matplotlib`, Fed & BCB APIs | Completed |
 | [`usd_brl_modeling/`](./usd_brl_modeling/) | Modular time-series and machine learning pipeline testing how interest rate differentials, inflation spreads (CPI vs. IPCA), and commodities drive USD/BRL | Python, `scikit-learn`, `statsmodels`, `matplotlib`, FRED & BCB APIs | Completed |
 | [`inequality_labor_dynamics/`](./inequality_labor_dynamics/) | Modular comparative R analysis of Gini trajectories, tail income dispersion, gender labor participation gaps, and indexed quarterly real wages across the US and Brazil | R (`tidyverse`, `ggplot2`, `patchwork`), World Bank, FRED, BCB/IBGE | Completed |
@@ -18,8 +18,13 @@ A collection of empirical macroeconomics, econometrics, and data engineering pro
 
 ## Completed Projects
 
-### 1. US–Brazil Policy Rate Regression (`fedfunds_selic_regression.py`)
-Pulls historical benchmark interest rate series from FRED and Banco Central do Brasil's SGS API to evaluate how closely Brazilian monetary policy tracks US rate cycles. The script automates API ingestion, aligns time-series frequencies, and runs Ordinary Least Squares (OLS) diagnostics to quantify rate pass-through and spread behavior.
+### 1. US–Brazil Policy Rate Transmission & Lead–Lag Dynamics ([`policy_rate_transmission/`](./policy_rate_transmission/))
+A modular econometric pipeline (`config.py`, `data_ingestion.py`, `econometrics.py`, `visualization.py`, `main.py`) evaluating benchmark interest rate co-movement, spread stationarity, and policy timing between the US Federal Funds rate (`FRED:FEDFUNDS`) and Brazil's annualized effective Selic rate (`BCB SGS:4189`) from 2015 to present. Augmented Dickey–Fuller tests, Newey–West HAC regressions, and $\pm 6$-month cross-correlations show strong long-run level co-movement ($\beta = 0.90$, $p = 0.0072$) around a `+8.02 pp` mean spread, while monthly rate adjustments reflect COPOM policy inertia ($\Delta \text{Selic}_{t-1} = 0.79$, $R^2 = 0.62$) and preemptive Brazilian rate cycles leading the Fed by 3–6 months ($r = 0.36$ at $k = -6\text{m}$).
+
+![US-Brazil Policy Rate Transmission Chart](./policy_rate_transmission/fedfunds_selic_transmission.png)
+
+* **Full write-up & takeaways:** [`policy_rate_transmission/README.md`](./policy_rate_transmission/README.md)
+* **Source code & outputs:** [`main.py`](./policy_rate_transmission/main.py) | [`fedfunds_selic_dataset.csv`](./policy_rate_transmission/fedfunds_selic_dataset.csv)
 
 ### 2. Bilingual Central Bank Sentiment Analysis ([`central_bank_sentiment/`](./central_bank_sentiment/))
 Scores 40 recent policy releases—20 FOMC statements in English and 20 COPOM communiqués in Portuguese—using parallel domain lexicons rather than machine translation. Normalizing keyword counts onto a `[-1, +1]` scale shows strong alignment between statement tone and subsequent rate decisions (`r = 0.702` for COPOM and `r = 0.483` for FOMC).
